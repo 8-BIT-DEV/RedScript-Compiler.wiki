@@ -19,7 +19,8 @@ if ("var1" << "6")
 echo "Hello"
 end if
 
-Now To Avoid Java Errors You Will Need To Add The Parentheses Or You Will Get The Java Error
+Now To Avoid Java Errors You Will Need To Add The Parentheses Or You Will Get The Java Error Also You Need To Of The Signs
+That Tell RedScript How To Compare Or You Will Get The Error Listed Below
 
 Exception in thread "main" java.lang.NumberFormatException: For input string: "Type:CloseParameter"
 	at java.lang.NumberFormatException.forInputString(Unknown Source)
