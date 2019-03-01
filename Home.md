@@ -1,0 +1,1 @@
+Welcome to the RedScript-Compiler wiki!
