@@ -6,7 +6,7 @@ echo "Hello World"
 end if
 
 Note That This Is An Int Variable And You Need Select The Type Of Variable Like
-if string(conditions) Or if int (conditions)
+if string (conditions) Or if int (conditions)
 
 With Int's You May Check If It Is Greater Of Lesser
 
