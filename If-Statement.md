@@ -1,21 +1,22 @@
 The If Statement A Important Part of Every Coding Language This Page Will Cover How To Use The If Statement In RedScript
 
 Basic Syntax:
-if ("var1" == "33")
+if int ("var1" == "33")
 echo "Hello World"
 end if
 
-Note That This Is An Int Variable
+Note That This Is An Int Variable And You Need Select The Type Of Variable Like
+if string(conditions) Or if int (conditions)
 
 With Int's You May Check If It Is Greater Of Lesser
 
 Greater Syntax:
-if ("var1" >> "3")
+if int ("var1" >> "3")
 echo "Hi"
 end if
 
 Lesser Syntax:
-if ("var1" << "6")
+if int ("var1" << "6")
 echo "Hello"
 end if
 
